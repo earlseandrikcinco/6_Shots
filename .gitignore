@@ -1,0 +1,16 @@
+# Rust build artifacts
+server/target/
+
+# Environment variables
+.env
+.env.*
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
