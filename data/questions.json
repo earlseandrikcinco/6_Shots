@@ -1,0 +1,50 @@
+[
+  {
+    "question_id": "q-000001",
+    "category": "geography",
+    "question": "Which country has the most natural lakes in the world?",
+    "choices": ["Canada", "Finland", "Russia", "Brazil"],
+    "answer_index": 0,
+    "explanation": "Finland is famous for lakes per capita, and Russia is huge, but Canada has more total natural lakes."
+  },
+  {
+    "question_id": "q-000002",
+    "category": "math",
+    "question": "What is 15% of 200?",
+    "choices": ["25", "30", "35", "40"],
+    "answer_index": 1,
+    "explanation": "10% is 20, half of that is 10, so 20 + 10 = 30."
+  },
+  {
+    "question_id": "q-000003",
+    "category": "music",
+    "question": "Which singer released the song 'I Should Be So Lucky'?",
+    "choices": ["Madonna", "Mika", "Kylie Minogue", "Hikaru Utada"],
+    "answer_index": 2,
+    "explanation": "Kylie Minogue's 1987 hit was written and produced by Stock Aitken Waterman, and it became her first UK number-one single."
+  },
+  {
+    "question_id": "q-000004",
+    "category": "society_and_culture",
+    "question": "Who is the son of Poseidon in Greek mythology and the undersea king in a Disney movie?",
+    "choices": ["Hercules", "Triton", "Jason", "Perseus"],
+    "answer_index": 1,
+    "explanation": "Triton is Ariel's father in Disney's The Little Mermaid, and his name comes from a Greek sea deity."
+  },
+  {
+    "question_id": "q-000005",
+    "category": "science",
+    "question": "Which substance occurs naturally on Earth in all three classical states of matter — solid, liquid and gas?",
+    "choices": ["Oxygen", "Glass", "Glycogen", "Water"],
+    "answer_index": 3,
+    "explanation": "Water freezes into ice and evaporates into vapor, so it occurs in Earth's frozen regions, bodies of water, and atmosphere."
+  },
+  {
+    "question_id": "q-000006",
+    "category": "science",
+    "question": "What is the name of the natural phenomenon that occurs when particles from the solar wind interact with gases in the atmosphere?",
+    "choices": ["Aurora", "Dawn", "Twilight", "Eclipse"],
+    "answer_index": 0,
+    "explanation": "Auroras form when charged solar particles excite atmospheric atoms and molecules, which release light as they return to lower-energy states."
+  }
+]

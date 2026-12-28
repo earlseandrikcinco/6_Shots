@@ -13,3 +13,7 @@ A daily browser game that tests your general knowledge, you only have 6 shots.
 ```bash
 cd server
 cargo run
+
+## Credits & Data Sources
+- Seed general knowledge questions adapted from [The Trivia API](https://the-trivia-api.com/) (licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). Questions have been normalized into a local dataset (with select custom distractors and notes).
+- Art and sprites drawn by hand in MS Paint.
