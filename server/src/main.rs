@@ -2,6 +2,7 @@ use axum::{Json, Router, extract::{Query, State}, routing::{get,post}, http::Sta
 use chrono::{NaiveDate, Utc};
 use std::{fs, sync::Arc};
 use serde::{Deserialize, Serialize};
+use tower_http::services::{self, ServeDir};
 
 async fn health() -> &'static str {
     "ok"
@@ -127,11 +128,14 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 
 
+
     let app = Router::new()
                         .route("/api/health", get(health))
                         .route("/api/daily", get(get_daily))
                         .route("/api/answer", post(submit_answer))
+                        .fallback_service(ServeDir::new("../../client"))
                         .with_state(Arc::new(questions));
+                        
     
     let listener = tokio::net::TcpListener::bind("127.0.0.1:3000")
                                     .await
